@@ -29,7 +29,7 @@ Here are some ideas to get you started:
 
 **Learning next**
 
-- C
+- C++
 - JavaScript
 - CSS
 
