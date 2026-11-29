@@ -21,7 +21,7 @@ Here are some ideas to get you started:
   <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=ransikamandiv"><img src="https://www.gitskins.com/api/section/hero?username=ransikamandiv&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F264357016%3Fu%3D172fa10d27927c3cfa060e3c28c9f73c16a70719%26v%3D4" alt="ransikamandiv hero visual" /></a>
 </p>
 
-**P.R.M.PIERIS** · Frontend or full-stack engineer
+**P.R.M.PIERIS** ·
 
 ## Currently learning
 
